@@ -1,0 +1,14 @@
+# Ignore Secrets
+service_account.json
+credentials.json
+.env
+
+# Ignore Python Cache
+__pycache__/
+*.pyc
+
+# Ignore OS Files
+.DS_Store
+
+# Ignore Large Data Files (แนะนำให้ exclude csv ด้วยถ้าไฟล์ใหญ่)
+*.csv
